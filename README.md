@@ -1,3 +1,5 @@
+
+
 # Unidecode #
 [![Build Status](https://travis-ci.org/xuender/unidecode.png)](https://travis-ci.org/xuender/unidecode)
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/me.xuender/unidecode/badge.svg)](https://maven-badges.herokuapp.com/maven-central/me.xuender/unidecode)
@@ -7,7 +9,7 @@ ASCII transliterations of Unicode string for Java.
 
 ## How to Use ##
 
-Edit pom.xml.
+Add the following dependency to pom.xml.
 
 ```xml
 <dependency>
